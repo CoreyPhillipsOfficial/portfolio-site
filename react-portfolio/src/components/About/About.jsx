@@ -1,5 +1,3 @@
-import React from 'react';
-
 import styles from './About.module.css';
 import { getImageUrl } from '../../utils';
 
@@ -16,28 +14,28 @@ export const About = () => {
                 <ul className={styles.aboutItems}>
                     <li className={styles.aboutItem}>
                         <img src={getImageUrl('about/cursorIcon.png')} alt="Cursor icon" />
-                        <div className='styles.aboutItemText'>
-                            <h3>Frontend Developer</h3>
+                        <div className={styles.aboutItemText}>
+                            <h3>Frontend</h3>
                             <p>
-                                I am a frontend developer with experience in building responsive and optimized websites.
+                                I build React interfaces with clear layouts and responsive styles.
                             </p>
                         </div>
                     </li>
                     <li className={styles.aboutItem}>
                         <img src={getImageUrl('about/serverIcon.png')} alt="Server icon" />
                         <div className={styles.aboutItemText}>
-                            <h3>Backend Developer</h3>
+                            <h3>Backend</h3>
                             <p>
-                                I have experience developing fast and optimized backend systems and APIs.
+                                My projects include Express APIs, databases, and authentication.
                             </p>
                         </div>
                     </li>
                     <li className={styles.aboutItem}>
                         <img src={getImageUrl('about/cursorIcon.png')} alt="UI icon" />
                         <div className={styles.aboutItemText}>
-                            <h3>UI Designer</h3>
+                            <h3>Interface design</h3>
                             <p>
-                                I design landing pages and have created design systems.
+                                I care about readable pages and straightforward user flows.
                             </p>
                         </div>
                     </li>

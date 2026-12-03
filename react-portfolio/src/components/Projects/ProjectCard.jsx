@@ -1,4 +1,4 @@
-import React from "react";
+/* eslint-disable react/prop-types -- Cards receive checked-in projects.json entries only. */
 
 import styles from "./ProjectCard.module.css";
 import { getImageUrl } from "../../utils";
