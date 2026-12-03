@@ -1,5 +1,3 @@
-import React from "react";
-
 import styles from "./Hero.module.css";
 import { getImageUrl } from "../../utils";
 
@@ -7,7 +5,7 @@ export const Hero = () => {
   return (
     <section className={styles.container}>
       <div className={styles.content}>
-        <h1 className={styles.title}>Hi, I'm Corey</h1>
+        <h1 className={styles.title}>Hi, I&apos;m Corey</h1>
         <p className={styles.description}>
           I build practical web apps and tools. See a project and the technologies I use.
         </p>
