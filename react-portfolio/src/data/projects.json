@@ -13,20 +13,5 @@
       "JWT"
     ],
     "demo": "https://platinumears.pro/"
-  },
-  {
-    "title": "Tech-Sync",
-    "imageSrc": "projects/tech-sync.png",
-    "description": "This is a MERN stack-based job matching platform. Job-seekers can sign up and match with jobs, while employers can sign up and post jobs that match with job-seekers.",
-    "skills": [
-      "Javascript",
-      "Node.js",
-      "Express.js",
-      "REACT",
-      "Vite",
-      "MongoDB",
-      "Stripe Payments"
-    ],
-    "demo": "https://tech-sync.io/talent"
   }
 ]
