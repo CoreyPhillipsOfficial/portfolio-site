@@ -2,8 +2,6 @@
 
 A React and Vite portfolio site with project links and a short introduction.
 
-[View the deployed site](https://corey-phillips.netlify.app/)
-
 ## Run locally
 
 ```sh
