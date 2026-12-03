@@ -9,8 +9,7 @@ export const Hero = () => {
       <div className={styles.content}>
         <h1 className={styles.title}>Hi, I'm Corey</h1>
         <p className={styles.description}>
-          I build practical web apps and tools. Explore a few projects and
-          the technologies I use.
+          I build practical web apps and tools. See a project and the technologies I use.
         </p>
         <a
           href="#contact"
